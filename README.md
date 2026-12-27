@@ -62,3 +62,4 @@ Set up the per game configuration on day one instead of fiddling with global set
 Ppsspp Gold 1 18 is a PlayStation Portable emulator distributed by the PPSSPP project. PlayStation and PSP are trademarks of Sony Interactive Entertainment. This page is an independent write up and is not affiliated with or endorsed by Sony or the PPSSPP developers.
 
 <!-- m:f233750561 -->
+
